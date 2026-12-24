@@ -28,11 +28,33 @@
 
 Security Researcher and Software Developer specializing in **Application Security**, **Penetration Testing**, and **Digital Forensics & Incident Response (DFIR)**. Focused on identifying systemic vulnerabilities, engineering secure workflows, and automating security infrastructure.
 
-+---------------------+-------------------------------------------------------+
-| Core Focus          | Vulnerability Assessment & Offensive Security Operations |
-| Primary OS          | Linux (Kali Linux / Ubuntu Server)                    |
-| Current Endeavor    | Developing VS Code Extensions & Security Tooling      |
-+---------------------+-------------------------------------------------------+
+| | |
+| :--- | :--- |
+| **Core Focus** | Vulnerability Assessment & Offensive Security Operations |
+| **Primary OS** | Linux (Kali Linux / Ubuntu Server) |
+| **Current Endeavor** | Developing VS Code Extensions & Security Tooling |
+
+---
+
+### Featured Project — SafiMic
+
+<p align="center">
+  <a href="https://github.com/yassinalkhulaqi/SafiMic"><img src="https://raw.githubusercontent.com/yassinalkhulaqi/SafiMic/main/docs/logo.svg" width="72" alt="SafiMic logo" /></a>
+  <br />
+  <b><a href="https://github.com/yassinalkhulaqi/SafiMic">SafiMic</a> — Free, open-source AI-powered microphone noise suppression for Windows, Linux and Android with real-time denoising and virtual microphone support.</b>
+  <br />
+  <a href="https://raw.githubusercontent.com/yassinalkhulaqi/SafiMic/main/downloads/SafiMic_0.1.0_x64-setup.exe"><img src="https://raw.githubusercontent.com/yassinalkhulaqi/SafiMic/main/downloads/windows-download.png" width="72" alt="Download for Windows (.exe)" /></a>
+  <a href="https://raw.githubusercontent.com/yassinalkhulaqi/SafiMic/main/downloads/SafiMic-v0.2.5.apk"><img src="https://raw.githubusercontent.com/yassinalkhulaqi/SafiMic/main/downloads/android-download.png" width="72" alt="Download for Android (.apk)" /></a>
+  <br />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Audio_Processing-0891B2?style=flat-square" alt="Audio Processing" />
+  <img src="https://img.shields.io/badge/DeepFilterNet3-7C3AED?style=flat-square" alt="DeepFilterNet3" />
+  <img src="https://img.shields.io/badge/RNNoise-DB2777?style=flat-square" alt="RNNoise" />
+  <img src="https://img.shields.io/badge/DSP-F59E0B?style=flat-square" alt="DSP" />
+</p>
 
 
 ---
@@ -107,21 +129,10 @@ Security Researcher and Software Developer specializing in **Application Securit
 
 | Repository | Focus Area | Description |
 | :--- | :--- | :--- |
+| **[`SafiMic`](https://github.com/yassinalkhulaqi/SafiMic)** | Audio Processing | Free open-source microphone cleaner for Windows, Linux and Android — neural noise removal with a virtual mic and phone-as-microphone streaming. |
 | **`flutter-devkit`** | Developer Tooling | VS Code Extension for accelerating Flutter engineering workflows. |
 | **`pentest-labs`** | Vulnerability Research | Custom vulnerable environments and exploit documentation. |
 | **`wazuh-lab`** | SIEM & Blue Team | Enterprise SIEM deployment & threat detection telemetry. |
-| **[`SafiMic`](https://github.com/yassinalkhulaqi/SafiMic)** | Audio Processing | Free open-source microphone cleaner for Windows, Linux and Android — neural noise removal with a virtual mic and phone-as-microphone streaming. |
-
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
-  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Audio_Processing-0891B2?style=flat-square" alt="Audio Processing" />
-  <img src="https://img.shields.io/badge/DeepFilterNet3-7C3AED?style=flat-square" alt="DeepFilterNet3" />
-  <img src="https://img.shields.io/badge/RNNoise-DB2777?style=flat-square" alt="RNNoise" />
-  <img src="https://img.shields.io/badge/DSP-F59E0B?style=flat-square" alt="DSP" />
-</p>
 
 ---
 
